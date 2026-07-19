@@ -1,0 +1,2 @@
+No external packages required
+for the future scope we need arduino or raspberry pi as microcontrollers/boards and storage devices for saving the data
